@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# Disallow internal design documents and implementation details from search engines
+Disallow: /design.md
+Disallow: /fortune-design-system-spec.md
+Disallow: /fortune-design-implementation.html
+
 Sitemap: https://rudraagromills.com/sitemap.xml
